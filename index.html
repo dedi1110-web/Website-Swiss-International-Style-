@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÜLLER & KRAUS | Architecture</title>
+    <style>
+        /* ========================================
+           SWISS INTERNATIONAL STYLE
+           Architecture Firm Web Design
+           ======================================== */
+
+        :root {
+            /* Color Palette */
+            --white: #FFFFFF;
+            --concrete-gray: #8B8B8B;
+            --concrete-dark: #5C5C5C;
+            --black: #0A0A0A;
+            --industrial-orange: #E65C1C;
+
+            /* Typography */
+            --font-primary: 'Helvetica Neue', Helvetica, Arial, 'Arial Black', sans-serif;
+
+            /* Grid & Borders */
+            --border-thick: 3px solid var(--black);
+            --border-thin: 1px solid var(--concrete-gray);
+            --border-orange: 3px solid var(--industrial-orange);
+
+            /* Spacing */
+            --section-padding: 80px 60px;
+            --grid-gap: 0;
+        }
+
+        /* Reset & Base */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.4;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.04em;
+            line-height: 0.9;
+        }
+
+        .text-huge {
+            font-size: clamp(4rem, 12vw, 10rem);
+        }
+
+        .text-large {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+        }
+
+        .text-medium {
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+        }
+
+        .text-small {
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            max-width: 60ch;
+        }
+
+        /* Grid System */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            width: 100%;
+            border-top: var(--border-thick);
+            border-left: var(--border-thick);
+        }
+
+        .grid-cell {
+            border-right: var(--border-thick);
+            border-bottom: var(--border-thick);
+            padding: 30px;
+            position: relative;
+        }
+
+        .grid-cell--no-padding {
+            padding: 0;
+        }
+
+        .grid-cell--span-3 { grid-column: span 3; }
+        .grid-cell--span-4 { grid-column: span 4; }
+        .grid-cell--span-6 { grid-column: span 6; }
+        .grid-cell--span-8 { grid-column: span 8; }
+        .grid-cell--span-12 { grid-column: span 12; }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--white);
+        }
+
+        .nav__inner {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            border-bottom: var(--border-thick);
+        }
+
+        .nav__logo {
+            grid-column: span 3;
+            padding: 25px 30px;
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            border-right: var(--border-thick);
+            background: var(--black);
+            color: var(--white);
+            text-decoration: none;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .nav__logo:hover {
+            background: var(--industrial-orange);
+            color: var(--white);
+        }
+
+        .nav__menu {
+            grid-column: span 9;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .nav__link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px 20px;
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            color: var(--black);
+            border-left: var(--border-thick);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav__link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--industrial-orange);
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+            z-index: -1;
+        }
+
+        .nav__link:hover {
+            color: var(--white);
+        }
+
+        .nav__link:hover::before {
+            transform: translateY(0);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            padding-top: 80px;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .hero__content {
+            grid-column: span 5;
+            border-right: var(--border-thick);
+            padding: var(--section-padding);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: var(--white);
+        }
+
+        .hero__title {
+            margin-bottom: 40px;
+        }
+
+        .hero__title span {
+            display: block;
+        }
+
+        .hero__tagline {
+            font-size: 1.25rem;
+            line-height: 1.4;
+            color: var(--concrete-dark);
+            border-top: var(--border-thick);
+            padding-top: 30px;
+        }
+
+        .hero__tagline strong {
+            color: var(--industrial-orange);
+        }
+
+        .hero__image {
+            grid-column: span 7;
+            position: relative;
+            overflow: hidden;
+            background: var(--concrete-gray);
+        }
+
+        .hero__image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(110%);
+            transition: filter 0.5s ease;
+        }
+
+        .hero__image:hover img {
+            filter: grayscale(20%) contrast(100%);
+        }
+
+        .hero__overlay {
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+            background: var(--industrial-orange);
+            padding: 15px 25px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+        }
+
+        /* Section Headers */
+        .section-header {
+            padding: 60px;
+            border-bottom: var(--border-thick);
+        }
+
+        .section-header__label {
+            color: var(--industrial-orange);
+            margin-bottom: 15px;
+        }
+
+        .section-header__title {
+            font-size: clamp(3rem, 8vw, 6rem);
+        }
+
+        /* About Section */
+        .about {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .about__statement {
+            grid-column: span 8;
+            padding: var(--section-padding);
+            border-right: var(--border-thick);
+        }
+
+        .about__statement p {
+            font-size: 1.5rem;
+            line-height: 1.5;
+            text-indent: 60px;
+        }
+
+        .about__stats {
+            grid-column: span 4;
+            display: grid;
+            grid-template-rows: repeat(4, 1fr);
+        }
+
+        .stat {
+            border-bottom: var(--border-thick);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .stat:last-child {
+            border-bottom: none;
+        }
+
+        .stat:hover {
+            background: var(--industrial-orange);
+        }
+
+        .stat:hover .stat__value,
+        .stat:hover .stat__label {
+            color: var(--white);
+        }
+
+        .stat__value {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--black);
+            transition: color 0.3s ease;
+        }
+
+        .stat__label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--concrete-gray);
+            margin-top: 5px;
+            transition: color 0.3s ease;
+        }
+
+        /* Projects Section */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .project-card {
+            grid-column: span 6;
+            border-right: var(--border-thick);
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+        }
+
+        .project-card:nth-child(2n) {
+            border-right: none;
+        }
+
+        .project-card:nth-last-child(-n+2) {
+            border-bottom: none;
+        }
+
+        .project-card__image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(115%);
+            transition: all 0.5s ease;
+        }
+
+        .project-card:hover .project-card__image {
+            filter: grayscale(0%) contrast(100%);
+            transform: scale(1.05);
+        }
+
+        .project-card__overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.8) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-card:hover .project-card__overlay {
+            opacity: 1;
+        }
+
+        .project-card__number {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--industrial-orange);
+            line-height: 1;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover .project-card__number {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-card__title {
+            font-size: 1.5rem;
+            color: var(--white);
+            margin-bottom: 5px;
+        }
+
+        .project-card__category {
+            font-size: 0.75rem;
+            color: var(--industrial-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* Awards Section */
+        .awards {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .awards__list {
+            grid-column: span 12;
+        }
+
+        .award-item {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            border-bottom: var(--border-thick);
+            transition: background 0.3s ease;
+        }
+
+        .award-item:hover {
+            background: var(--black);
+        }
+
+        .award-item:hover .award-item__year,
+        .award-item:hover .award-item__title,
+        .award-item:hover .award-item__org {
+            color: var(--white);
+        }
+
+        .award-item:hover .award-item__icon {
+            color: var(--industrial-orange);
+        }
+
+        .award-item__year {
+            grid-column: span 2;
+            padding: 40px 30px;
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--industrial-orange);
+            border-right: var(--border-thick);
+            transition: color 0.3s ease;
+        }
+
+        .award-item__icon {
+            grid-column: span 1;
+            padding: 40px 30px;
+            font-size: 1.5rem;
+            border-right: var(--border-thick);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.3s ease;
+        }
+
+        .award-item__title {
+            grid-column: span 6;
+            padding: 40px 30px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            border-right: var(--border-thick);
+            transition: color 0.3s ease;
+        }
+
+        .award-item__org {
+            grid-column: span 3;
+            padding: 40px 30px;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--concrete-gray);
+            transition: color 0.3s ease;
+        }
+
+        /* Services Section */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .service-card {
+            grid-column: span 4;
+            padding: 50px 40px;
+            border-right: var(--border-thick);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:nth-child(3n) {
+            border-right: none;
+        }
+
+        .service-card:hover {
+            background: var(--concrete-gray);
+        }
+
+        .service-card:hover .service-card__number,
+        .service-card:hover .service-card__title,
+        .service-card:hover .service-card__desc {
+            color: var(--white);
+        }
+
+        .service-card__number {
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--industrial-orange);
+            line-height: 1;
+            margin-bottom: 20px;
+            transition: color 0.3s ease;
+        }
+
+        .service-card__title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .service-card__desc {
+            font-size: 0.875rem;
+            color: var(--concrete-dark);
+            line-height: 1.6;
+            transition: color 0.3s ease;
+        }
+
+        /* Contact Section */
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .contact__info {
+            grid-column: span 5;
+            padding: var(--section-padding);
+            border-right: var(--border-thick);
+        }
+
+        .contact__label {
+            color: var(--industrial-orange);
+            margin-bottom: 20px;
+        }
+
+        .contact__title {
+            font-size: clamp(2rem, 5vw, 4rem);
+            margin-bottom: 40px;
+        }
+
+        .contact__address {
+            margin-bottom: 40px;
+        }
+
+        .contact__address p {
+            margin-bottom: 10px;
+            color: var(--concrete-dark);
+        }
+
+        .contact__email {
+            display: inline-block;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--black);
+            text-decoration: none;
+            border-bottom: 3px solid var(--industrial-orange);
+            padding-bottom: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .contact__email:hover {
+            background: var(--industrial-orange);
+            color: var(--white);
+            border-color: transparent;
+        }
+
+        .contact__map {
+            grid-column: span 7;
+            background: var(--concrete-gray);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact__map img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(110%);
+            transition: filter 0.5s ease;
+        }
+
+        .contact__map:hover img {
+            filter: grayscale(20%) contrast(100%);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .footer__brand {
+            grid-column: span 4;
+        }
+
+        .footer__logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            margin-bottom: 20px;
+        }
+
+        .footer__copyright {
+            font-size: 0.75rem;
+            color: var(--concrete-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .footer__links {
+            grid-column: span 8;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .footer__column h4 {
+            font-size: 0.875rem;
+            margin-bottom: 20px;
+            color: var(--industrial-orange);
+        }
+
+        .footer__column a {
+            display: block;
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.875rem;
+            margin-bottom: 10px;
+            transition: color 0.3s ease;
+        }
+
+        .footer__column a:hover {
+            color: var(--industrial-orange);
+        }
+
+        /* Marquee */
+        .marquee {
+            overflow: hidden;
+            background: var(--black);
+            padding: 20px 0;
+            border-top: var(--border-thick);
+            border-bottom: var(--border-thick);
+        }
+
+        .marquee__inner {
+            display: flex;
+            animation: marquee 30s linear infinite;
+        }
+
+        .marquee__content {
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+        }
+
+        .marquee__text {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-right: 60px;
+        }
+
+        .marquee__text::after {
+            content: '●';
+            color: var(--industrial-orange);
+            margin-left: 60px;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Image Styles */
+        .hero__image img,
+        .project-card img,
+        .contact__map img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(110%);
+            transition: filter 0.5s ease;
+        }
+
+        .hero__image:hover img,
+        .project-card:hover img,
+        .contact__map:hover img {
+            filter: grayscale(20%) contrast(100%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .grid-container {
+                grid-template-columns: repeat(6, 1fr);
+            }
+
+            .grid-cell--span-3,
+            .grid-cell--span-4,
+            .grid-cell--span-6,
+            .grid-cell--span-8 {
+                grid-column: span 6;
+            }
+
+            .hero__content {
+                grid-column: span 12;
+                border-right: none;
+                border-bottom: var(--border-thick);
+            }
+
+            .hero__image {
+                grid-column: span 12;
+            }
+
+            .about__statement {
+                grid-column: span 12;
+                border-right: none;
+                border-bottom: var(--border-thick);
+            }
+
+            .about__stats {
+                grid-column: span 12;
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .project-card {
+                grid-column: span 6;
+            }
+
+            .service-card {
+                grid-column: span 6;
+                border-right: var(--border-thick);
+            }
+
+            .service-card:nth-child(2n) {
+                border-right: none;
+            }
+
+            .contact__info {
+                grid-column: span 12;
+                border-right: none;
+                border-bottom: var(--border-thick);
+            }
+
+            .contact__map {
+                grid-column: span 12;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --section-padding: 40px 20px;
+            }
+
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-cell--span-3,
+            .grid-cell--span-4,
+            .grid-cell--span-6,
+            .grid-cell--span-8,
+            .grid-cell--span-12 {
+                grid-column: span 2;
+            }
+
+            .nav__inner {
+                grid-template-columns: 1fr;
+            }
+
+            .nav__logo {
+                grid-column: span 1;
+                border-right: none;
+                border-bottom: var(--border-thick);
+                text-align: center;
+            }
+
+            .nav__menu {
+                grid-column: span 1;
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav__link {
+                border-right: var(--border-thick);
+                border-bottom: none;
+            }
+
+            .nav__link:nth-child(2n) {
+                border-right: none;
+            }
+
+            .about__stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stat {
+                border-right: var(--border-thick);
+            }
+
+            .stat:nth-child(2n) {
+                border-right: none;
+            }
+
+            .stat:nth-last-child(-n+2) {
+                border-bottom: var(--border-thick);
+            }
+
+            .project-card {
+                grid-column: span 2;
+                border-right: none;
+            }
+
+            .project-card:nth-last-child(-n+2) {
+                border-bottom: var(--border-thick);
+            }
+
+            .service-card {
+                grid-column: span 2;
+                border-right: none;
+                border-bottom: var(--border-thick);
+            }
+
+            .service-card:nth-last-child(-n+1) {
+                border-bottom: none;
+            }
+
+            .award-item {
+                grid-template-columns: 1fr;
+            }
+
+            .award-item__year,
+            .award-item__icon,
+            .award-item__title,
+            .award-item__org {
+                grid-column: span 1;
+                border-right: none;
+                border-bottom: var(--border-thick);
+            }
+
+            .award-item__org {
+                border-bottom: none;
+            }
+
+            .footer {
+                grid-template-columns: 1fr;
+            }
+
+            .footer__brand {
+                grid-column: span 1;
+                margin-bottom: 40px;
+            }
+
+            .footer__links {
+                grid-column: span 1;
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Utility Classes */
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--white);
+            border-left: var(--border-thick);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--black);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--industrial-orange);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">MÜLLER & KRAUS</a>
+            <div class="nav__menu">
+                <a href="#about" class="nav__link">About</a>
+                <a href="#projects" class="nav__link">Projects</a>
+                <a href="#services" class="nav__link">Services</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title text-huge">
+                <span>Form</span>
+                <span>Follows</span>
+                <span>Function</span>
+            </h1>
+            <p class="hero__tagline">
+                Award-winning architectural practice specializing in <strong>concrete structures</strong>, 
+                institutional buildings, and urban interventions since 1987.
+            </p>
+        </div>
+        <div class="hero__image">
+            <img src="imgs/zurich-brutalist-concrete-architecture-spiral-ramp.jpg" alt="Swiss brutalist concrete architecture with spiral ramp">
+            <div class="hero__overlay">Est. 1987 — Zürich</div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee__inner">
+            <div class="marquee__content">
+                <span class="marquee__text">Pritzker Prize Laureates</span>
+                <span class="marquee__text">Swiss Concrete Award</span>
+                <span class="marquee__text">European Architecture Prize</span>
+                <span class="marquee__text">World Architecture Festival</span>
+                <span class="marquee__text">DAM Preis Winner</span>
+            </div>
+            <div class="marquee__content">
+                <span class="marquee__text">Pritzker Prize Laureates</span>
+                <span class="marquee__text">Swiss Concrete Award</span>
+                <span class="marquee__text">European Architecture Prize</span>
+                <span class="marquee__text">World Architecture Festival</span>
+                <span class="marquee__text">DAM Preis Winner</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about grid-container">
+        <div class="section-header grid-cell grid-cell--span-12">
+            <p class="text-small section-header__label">01 — The Firm</p>
+            <h2 class="section-header__title">Philosophy</h2>
+        </div>
+        <div class="about__statement grid-cell grid-cell--span-8">
+            <p>
+                Müller & Kraus operates at the intersection of rigorous structural engineering 
+                and reductive aesthetic principles. Our work is characterized by a commitment 
+                to honest materiality, precision detailing, and the timeless vocabulary of 
+                reinforced concrete. We believe architecture should be permanent, authoritative, 
+                and fundamentally human in its scale and proportion.
+            </p>
+        </div>
+        <div class="about__stats grid-cell grid-cell--span-4">
+            <div class="stat">
+                <span class="stat__value">127</span>
+                <span class="stat__label">Projects Completed</span>
+            </div>
+            <div class="stat">
+                <span class="stat__value">38</span>
+                <span class="stat__label">Years of Practice</span>
+            </div>
+            <div class="stat">
+                <span class="stat__value">14</span>
+                <span class="stat__label">International Awards</span>
+            </div>
+            <div class="stat">
+                <span class="stat__value">6</span>
+                <span class="stat__label">Countries</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects grid-container">
+        <div class="section-header grid-cell grid-cell--span-12">
+            <p class="text-small section-header__label">02 — Selected Work</p>
+            <h2 class="section-header__title">Projects</h2>
+        </div>
+        <article class="project-card">
+            <img src="imgs/modern-concrete-museum-architecture-interior.jpg" alt="Basel Museum of Art interior with concrete architecture">
+            <div class="project-card__overlay">
+                <span class="project-card__number">01</span>
+                <h3 class="project-card__title">Basel Museum of Art</h3>
+                <span class="project-card__category">Cultural — 2023</span>
+            </div>
+        </article>
+        <article class="project-card">
+            <img src="imgs/brutalist-concrete-residential-house-facade.jpg" alt="Zurich Concrete House residential architecture">
+            <div class="project-card__overlay">
+                <span class="project-card__number">02</span>
+                <h3 class="project-card__title">Zurich Concrete House</h3>
+                <span class="project-card__category">Residential — 2022</span>
+            </div>
+        </article>
+        <article class="project-card">
+            <img src="imgs/brutalist-concrete-bus-station-architecture-bw.jpg" alt="Munich Transit Hub brutalist concrete architecture">
+            <div class="project-card__overlay">
+                <span class="project-card__number">03</span>
+                <h3 class="project-card__title">Munich Transit Hub</h3>
+                <span class="project-card__category">Infrastructure — 2021</span>
+            </div>
+        </article>
+        <article class="project-card">
+            <img src="imgs/geisel-library-brutalist-concrete-architecture.jpg" alt="Berlin University Library brutalist concrete architecture">
+            <div class="project-card__overlay">
+                <span class="project-card__number">04</span>
+                <h3 class="project-card__title">Berlin University Library</h3>
+                <span class="project-card__category">Educational — 2020</span>
+            </div>
+        </article>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services grid-container">
+        <div class="section-header grid-cell grid-cell--span-12">
+            <p class="text-small section-header__label">03 — Capabilities</p>
+            <h2 class="section-header__title">Services</h2>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">01</span>
+            <h3 class="service-card__title">Architectural Design</h3>
+            <p class="service-card__desc">
+                Comprehensive architectural services from concept through construction 
+                documentation, with particular expertise in concrete geometry and 
+                structural expressionism.
+            </p>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">02</span>
+            <h3 class="service-card__title">Urban Planning</h3>
+            <p class="service-card__desc">
+                Large-scale urban interventions that consider context, history, 
+                and future needs while maintaining rigorous formal discipline.
+            </p>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">03</span>
+            <h3 class="service-card__title">Interior Architecture</h3>
+            <p class="service-card__desc">
+                Bespoke interior environments that extend our exterior language 
+                inward, creating coherent spatial experiences.
+            </p>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">04</span>
+            <h3 class="service-card__title">Restoration</h3>
+            <p class="service-card__desc">
+                Sensitive intervention in historic structures, balancing preservation 
+                requirements with contemporary architectural expression.
+            </p>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">05</span>
+            <h3 class="service-card__title">Furniture Design</h3>
+            <p class="service-card__desc">
+                Custom furniture and fixture design that extends our architectural 
+                principles into the domestic scale.
+            </p>
+        </div>
+        <div class="service-card grid-cell grid-cell--span-4">
+            <span class="service-card__number">06</span>
+            <h3 class="service-card__title">Consulting</h3>
+            <p class="service-card__desc">
+                Strategic advisory services for institutions and developers 
+                seeking rigorous architectural vision for complex projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards grid-container">
+        <div class="section-header grid-cell grid-cell--span-12">
+            <p class="text-small section-header__label">04 — Recognition</p>
+            <h2 class="section-header__title">Awards</h2>
+        </div>
+        <div class="awards__list grid-cell grid-cell--span-12">
+            <div class="award-item">
+                <span class="award-item__year">2023</span>
+                <span class="award-item__icon">◆</span>
+                <h3 class="award-item__title">Swiss Concrete Award</h3>
+                <span class="award-item__org">Swiss Concrete Association</span>
+            </div>
+            <div class="award-item">
+                <span class="award-item__year">2022</span>
+                <span class="award-item__icon">◆</span>
+                <h3 class="award-item__title">European Prize for Architecture</h3>
+                <span class="award-item__org">European Architects Council</span>
+            </div>
+            <div class="award-item">
+                <span class="award-item__year">2021</span>
+                <span class="award-item__icon">◆</span>
+                <h3 class="award-item__title">DAM Preis</h3>
+                <span class="award-item__org">German Architecture Museum</span>
+            </div>
+            <div class="award-item">
+                <span class="award-item__year">2020</span>
+                <span class="award-item__icon">◆</span>
+                <h3 class="award-item__title">World Architecture Festival Winner</h3>
+                <span class="award-item__org">World Architecture Community</span>
+            </div>
+            <div class="award-item">
+                <span class="award-item__year">2019</span>
+                <span class="award-item__icon">◆</span>
+                <h3 class="award-item__title">Alvar Aalto Medal</h3>
+                <span class="award-item__org">Alvar Aalto Foundation</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact grid-container">
+        <div class="section-header grid-cell grid-cell--span-12">
+            <p class="text-small section-header__label">05 — Get in Touch</p>
+            <h2 class="section-header__title">Contact</h2>
+        </div>
+        <div class="contact__info grid-cell grid-cell--span-5">
+            <p class="text-small contact__label">Start a Conversation</p>
+            <h3 class="contact__title">Let's Build Something Permanent</h3>
+            <div class="contact__address">
+                <p>Bahnhofstrasse 45</p>
+                <p>8001 Zürich, Switzerland</p>
+                <p>+41 44 123 45 67</p>
+            </div>
+            <a href="mailto:info@muller-kraus.ch" class="contact__email">info@muller-kraus.ch</a>
+        </div>
+        <div class="contact__map grid-cell grid-cell--span-7">
+            <img src="imgs/zurich_brutalist_concrete_architecture_facade.jpg" alt="Zurich office location map">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__brand">
+            <div class="footer__logo">MÜLLER & KRAUS</div>
+            <p class="footer__copyright">© 2024 All Rights Reserved</p>
+        </div>
+        <div class="footer__links">
+            <div class="footer__column">
+                <h4>Office</h4>
+                <a href="#">Zürich (HQ)</a>
+                <a href="#">Berlin</a>
+                <a href="#">Milan</a>
+            </div>
+            <div class="footer__column">
+                <h4>Social</h4>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">ArchDaily</a>
+            </div>
+            <div class="footer__column">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Impressum</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

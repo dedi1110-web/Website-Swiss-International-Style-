@@ -1,0 +1,600 @@
+[
+  {
+    "query": "A striking architectural photograph of a minimalist concrete residential house with bold geometric forms",
+    "image_info": {
+      "url": "https://cdn.home-designing.com/wp-content/uploads/2020/04/stunning-brutalist-architecture-1024x512.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 83333,
+      "width": 1024,
+      "height": 512,
+      "total_pixels": 524288,
+      "basic_score": 0.8480552901377522,
+      "file_name": "brutalist-concrete-residential-architecture-geometric-design.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is an exceptional match for the search query and prompt. It perfectly showcases brutalist architecture with its raw concrete texture, monolithic appearance, and bold geometric forms. The composition is dramatic, highlighting the structural engineering (cantilever/pillars), and the clarity allows for inspection of surface details. There are no watermarks.",
+      "file_name": "brutalist-concrete-residential-architecture-geometric-design.jpg",
+      "caption": "A futuristic, brutalist-style concrete house raised on angled pillars, featuring sharp geometric lines and a minimalist balcony, with a white sports car parked beneath the structure in a foggy landscape.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A striking architectural photograph of a minimalist concrete residential house with bold geometric forms",
+    "image_info": {
+      "url": "https://cdn.home-designing.com/wp-content/uploads/2020/04/brutalist-house.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 295753,
+      "width": 1200,
+      "height": 849,
+      "total_pixels": 1018800,
+      "basic_score": 0.9498066455689196,
+      "file_name": "brutalist-concrete-residential-house-facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly aligns with the search query and prompt, showcasing a high-quality example of brutalist concrete residential architecture. The composition is professional, with excellent lighting that highlights the textures of the concrete, wood, and stone elements. There are no watermarks or artifacts.",
+      "file_name": "brutalist-concrete-residential-house-facade.jpg",
+      "caption": "A striking modern brutalist residence featuring a massive raw concrete upper volume balancing on a natural rock formation and concrete pillar, contrasted by warm wooden garage doors and a stone driveway at twilight.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A striking architectural photograph of a minimalist concrete residential house with bold geometric forms",
+    "image_info": {
+      "url": "https://media.yatzer.com/p1_tranquil_house_shiga_japan_form_kouichi_kimura_architects_yatzer-1400x933.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 156316,
+      "width": 1400,
+      "height": 933,
+      "total_pixels": 1306200,
+      "basic_score": 0.9191976337841893,
+      "file_name": "minimalist-brutalist-concrete-house-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent representation of brutalist and minimalist concrete architecture, matching the search query perfectly. The composition is symmetrical and professional, with warm lighting providing a beautiful contrast to the cool concrete tones. There are no visible watermarks.",
+      "file_name": "minimalist-brutalist-concrete-house-architecture.jpg",
+      "caption": "Front view of a minimalist residential building made of exposed concrete, featuring bold geometric block forms and warm accent lighting underneath, set against a cloudy sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A striking architectural photograph of a minimalist concrete residential house with bold geometric forms",
+    "image_info": {
+      "url": "https://cdn.home-designing.com/wp-content/uploads/2020/10/concrete-architecture.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 234973,
+      "width": 1200,
+      "height": 675,
+      "total_pixels": 810000,
+      "basic_score": 0.9321775616151458,
+      "file_name": "modern-concrete-brutalist-house-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a high-quality architectural shot of a concrete residence. The brutalist and minimalist aesthetic is captured effectively with bold geometric lines and raw textures. The lighting and composition are excellent.",
+      "file_name": "modern-concrete-brutalist-house-architecture.jpg",
+      "caption": "A striking modern residence featuring raw concrete architecture with a large cantilevered volume, minimalist geometric design, and an outdoor living space with a pool and cactus garden.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "A striking architectural photograph of a minimalist concrete residential house with bold geometric forms",
+    "image_info": {
+      "url": "https://homeg.org/wp-content/uploads/2025/01/1-brutalist-house-exterior-with-cascading-greenery-1024x1024.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 99996,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.936610545261216,
+      "file_name": "brutalist_concrete_house_geometric_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is an excellent match for both the search query and the prompt, showcasing a brutalist concrete residence with the specific geometric forms requested. The composition effectively uses the sloping terrain to highlight the architecture. The image is clear, professional, and free of any watermarks.",
+      "file_name": "brutalist_concrete_house_geometric_architecture.jpg",
+      "caption": "A striking brutalist concrete residential building featuring bold geometric forms, an external staircase, and lush tropical vegetation integrated into the structure on a sloping street.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Impressive architectural photography of a brutalist concrete transit hub or public transportation building",
+    "image_info": {
+      "url": "https://images.jacobinmag.com/wp-content/uploads/sites/4/2021/11/29103217/Preston-new-new.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 331707,
+      "width": 1600,
+      "height": 900,
+      "total_pixels": 1440000,
+      "basic_score": 0.9080700786629572,
+      "file_name": "brutalist-concrete-bus-station-architecture-bw.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is a quintessential example of Brutalist architecture, perfectly matching the search query and prompt. It depicts the iconic Preston Bus Station with its distinctive curved concrete facade. The composition is symmetrical and commanding, with high contrast and sharp detail.",
+      "file_name": "brutalist-concrete-bus-station-architecture-bw.jpg",
+      "caption": "A black and white architectural photograph of the brutalist Preston Bus Station, featuring its signature curved concrete tiers and glass-fronted waiting bays, with vintage buses parked in the foreground.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Impressive architectural photography of a brutalist concrete transit hub or public transportation building",
+    "image_info": {
+      "url": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2014/01/13/17/30-brutal-beaut2-rx.jpg?width=1200",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 161667,
+      "width": 1200,
+      "height": 900,
+      "total_pixels": 1080000,
+      "basic_score": 0.9390077308590716,
+      "file_name": "brutalist-concrete-transit-architecture-skybridge.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query for brutalist concrete architecture. It depicts a structure that fits the description of a public transit hub or parking facility with the distinct raw concrete aesthetic and geometric forms typical of the style. The lighting is excellent, highlighting the textures, and the composition is professional.",
+      "file_name": "brutalist-concrete-transit-architecture-skybridge.jpg",
+      "caption": "A wide architectural shot of a brutalist concrete structure featuring a glazed skybridge connecting a main building with rounded windows to a stair tower, situated above an empty open-air parking deck under a blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Impressive architectural photography of a brutalist concrete transit hub or public transportation building",
+    "image_info": {
+      "url": "https://media.bizj.us/view/img/12949879/metro-center-2.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 204170,
+      "width": 1024,
+      "height": 768,
+      "total_pixels": 786432,
+      "basic_score": 0.9272021026959606,
+      "file_name": "brutalist-concrete-metro-station-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 70.0,
+      "overall_score": 85.0,
+      "explanation": "The image perfectly embodies the search query, showcasing the iconic brutalist waffle-grid concrete architecture of the Washington Metro. The composition emphasizes the geometric patterns and scale of the structure. However, there is a visible photographer credit ('Image: Carolyn M. Proctor') in the bottom right corner.",
+      "file_name": "brutalist-concrete-metro-station-architecture.jpg",
+      "caption": "Interior view of a Washington Metro station featuring the iconic brutalist waffle-grid concrete vaulted ceiling, signage, and commuters on the platform.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Impressive architectural photography of a brutalist concrete transit hub or public transportation building",
+    "image_info": {
+      "url": "https://miro.medium.com/1*ocyd-qEXm7ovi5dZ5Vxm9w.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 206522,
+      "width": 1920,
+      "height": 702,
+      "total_pixels": 1347840,
+      "basic_score": 0.8485520474924635,
+      "file_name": "brutalist_concrete_bus_stop_architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 50.0,
+      "overall_score": 80.0,
+      "explanation": "The image is an excellent example of Brutalist transit architecture, fitting the search query perfectly with its raw concrete texture and geometric design. The lighting and composition are artistic and professional. However, a visible watermark ('HERWIGPHOTO.COM') in the bottom left corner affects the usability score.",
+      "file_name": "brutalist_concrete_bus_stop_architecture.jpg",
+      "caption": "A weathered Brutalist concrete bus stop featuring heavy geometric forms and vertical slats, illuminated by warm sunlight with a lone figure standing at the edge.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Grand architectural photograph of a university library or educational building made of raw concrete",
+    "image_info": {
+      "url": "https://substackcdn.com/image/fetch/$s_!ezXw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8800d4-e89c-4750-a773-1aef0ec6f150_1800x1192.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 224771,
+      "width": 1800,
+      "height": 1192,
+      "total_pixels": 2145600,
+      "basic_score": 0.7075648769103432,
+      "file_name": "geisel-library-brutalist-concrete-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is a definitive example of Brutalist architecture, featuring the iconic Geisel Library at UC San Diego. It perfectly matches the search query for a concrete university library. The lighting is excellent, highlighting the texture of the raw concrete against a clear blue sky, and the composition is grand and centered. There are no visible watermarks.",
+      "file_name": "geisel-library-brutalist-concrete-architecture.jpg",
+      "caption": "A majestic architectural photograph of the Geisel Library at the University of California, San Diego, showcasing its unique inverted pyramid Brutalist design made of raw concrete and glass, bathed in warm afternoon sunlight.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Grand architectural photograph of a university library or educational building made of raw concrete",
+    "image_info": {
+      "url": "https://external-preview.redd.it/the-geisel-library-at-ucsd-is-a-classic-brutalist-concrete-v0-ktcZCkZtD-rWY0eGynjQZ6uGT01crphIiQDVoEFLDg0.jpg?width=1080&crop=smart&auto=webp&s=c5e7bc7bd79a57cb299acb4aa62d8ff35c35d4c2",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 182188,
+      "width": 1080,
+      "height": 805,
+      "total_pixels": 869400,
+      "basic_score": 0.934517669726284,
+      "file_name": "geisel_library_brutalist_concrete_architecture_ucsd.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "This image is a perfect match for the query. It depicts the Geisel Library at UCSD, one of the most iconic examples of Brutalist concrete architecture in the world. The image is sharp, well-composed, well-lit, and free of watermarks.",
+      "file_name": "geisel_library_brutalist_concrete_architecture_ucsd.jpg",
+      "caption": "The iconic Geisel Library at the University of California, San Diego, featuring distinct Brutalist architecture with tiered concrete piers and glass enclosures against a blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Grand architectural photograph of a university library or educational building made of raw concrete",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/542a/3a6d/c07a/809a/0e00/0272/newsletter/brazilfox.jpg?1412053605",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 123872,
+      "width": 750,
+      "height": 422,
+      "total_pixels": 316500,
+      "basic_score": 0.8031516931550594,
+      "file_name": "geisel-library-ucsd-brutalist-concrete-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image captures the Geisel Library at UC San Diego, an iconic and definitive example of brutalist university architecture, making it a perfect match for the search query. The composition highlights the raw concrete piers and cantilevered floors effectively against the twilight sky. The image is free of watermarks.",
+      "file_name": "geisel-library-ucsd-brutalist-concrete-architecture.jpg",
+      "caption": "A dramatic view of the Geisel Library at the University of California, San Diego, showcasing its unique brutalist design with massive concrete supports holding up tiered, glass-enclosed floors during the blue hour.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Grand architectural photograph of a university library or educational building made of raw concrete",
+    "image_info": {
+      "url": "https://dailynorthwestern.com/wp-content/uploads/2025/04/Main-Library-Photo-Finian.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 319362,
+      "width": 2001,
+      "height": 1501,
+      "total_pixels": 3003501,
+      "basic_score": 0.5467376555517008,
+      "file_name": "brutalist-concrete-university-library-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly aligns with the search query and prompt, featuring a distinct example of Brutalist architecture typical of university libraries. The composition is strong, highlighting the geometric concrete structures against a clear sky, and the image is free of any watermarks.",
+      "file_name": "brutalist-concrete-university-library-architecture.jpg",
+      "caption": "A low-angle architectural photograph of a massive brutalist university library, showcasing its raw concrete facade, geometric cantilevered sections, and vertical pillars under a bright blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Grand architectural photograph of a university library or educational building made of raw concrete",
+    "image_info": {
+      "url": "https://d3qi0qp55mx5f5.cloudfront.net/architecture/i/locations/large_images/REG_large.jpg?mtime=1378903951",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 137401,
+      "width": 770,
+      "height": 553,
+      "total_pixels": 425810,
+      "basic_score": 0.8393741187405492,
+      "file_name": "brutalist-university-library-concrete-architecture-courtyard.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 70.0,
+      "overall_score": 85.0,
+      "explanation": "The image is an excellent representation of brutalist university architecture, specifically capturing the Joseph Regenstein Library. It perfectly fits the search query regarding concrete and modern educational buildings. The composition is strong, offering a sense of scale and context with the skyline. However, there is visible watermark text in the bottom left corner which slightly detracts from the usability.",
+      "file_name": "brutalist-university-library-concrete-architecture-courtyard.jpg",
+      "caption": "A high-angle architectural photograph of the brutalist Joseph Regenstein Library at the University of Chicago, featuring a textured concrete facade, a landscaped courtyard with walkways, and a gargoyle in the foreground against a city skyline.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural image of Swiss architecture in Zurich featuring raw concrete brutalist design",
+    "image_info": {
+      "url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2022/01/6423ac719003866042bacf2a2968831f-autosilobalestra-data.jpg?ver=ba98075b",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 2170398,
+      "width": 2100,
+      "height": 1500,
+      "total_pixels": 3150000,
+      "basic_score": 0.4450247163254166,
+      "file_name": "zurich-brutalist-concrete-architecture-spiral-ramp.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image captures the essence of Brutalist architecture with its emphasis on raw concrete, geometric shapes, and heavy massing, making it highly relevant to the search query. The spiral ramp and blocky facade are distinct architectural features often found in Swiss urban design. The image is technically excellent, with sharp focus, good dynamic range, and no watermarks.",
+      "file_name": "zurich-brutalist-concrete-architecture-spiral-ramp.jpg",
+      "caption": "A low-angle architectural photograph showcasing a Brutalist concrete structure with a distinctive spiral ramp and geometric tiered balconies against a blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural image of Swiss architecture in Zurich featuring raw concrete brutalist design",
+    "image_info": {
+      "url": "https://heartbrut.com/wp-content/uploads/2025/12/200528-unteraffoltern-ii-%C2%A9-karinburki-heartbrut-hb16-6.webp",
+      "img_format": "WEBP",
+      "mode": "RGBA",
+      "file_size": 395596,
+      "width": 1080,
+      "height": 1350,
+      "total_pixels": 1458000,
+      "basic_score": 0.888209129839684,
+      "file_name": "zurich_brutalist_concrete_architecture_facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing high-quality architectural photography of a Brutalist building with distinct raw concrete textures. The composition is strong, contrasting the heavy architectural forms with surrounding greenery, and the image is free of technical defects or watermarks.",
+      "file_name": "zurich_brutalist_concrete_architecture_facade.jpg",
+      "caption": "A low-angle architectural photograph of a Brutalist residential building in Zurich, characterized by raw concrete pillars, modular balconies with yellow awnings, and geometric facades, set against lush green trees and a cloudy sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural image of Swiss architecture in Zurich featuring raw concrete brutalist design",
+    "image_info": {
+      "url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2022/01/ff1c7944f56ea30f1a26bfb26bdb4b50-stadtbausteinhaus-data.png?ver=eaa15f68",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 1717207,
+      "width": 1302,
+      "height": 868,
+      "total_pixels": 1130136,
+      "basic_score": 0.9060034388477187,
+      "file_name": "modern-swiss-concrete-brick-architecture-zurich-diptych.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent match for the search query and prompt. It presents a high-quality diptych that showcases both the urban exterior context and the raw material details (concrete and brick) characteristic of modern Swiss and Brutalist-influenced architecture. The composition is professional, sharp, and free of watermarks.",
+      "file_name": "modern-swiss-concrete-brick-architecture-zurich-diptych.jpg",
+      "caption": "A diptych of modern Swiss architecture: the left side displays an angular exterior facade combining raw concrete and orange brickwork with protruding awnings, while the right side focuses on a raw concrete interior staircase, highlighting brutalist textures and geometric forms.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural image of Swiss architecture in Zurich featuring raw concrete brutalist design",
+    "image_info": {
+      "url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2022/01/9791550c51e0da1b253a55ad65316319-g_1_solid_faith-data.png?ver=d035ca37",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 3493742,
+      "width": 1614,
+      "height": 1120,
+      "total_pixels": 1807680,
+      "basic_score": 0.6621945329694533,
+      "file_name": "swiss_brutalist_concrete_church_architecture_exterior_interior.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is an exceptional example of Swiss brutalist architecture, featuring the specific raw concrete aesthetic requested. It presents a high-quality diptych (exterior and interior) with excellent lighting and sharpness. Note: While it perfectly matches the 'Swiss concrete brutalist' style, this specific building (Church of St. Nicolas) is located in Hérémence, not Zurich, though it is visually perfect for the query.",
+      "file_name": "swiss_brutalist_concrete_church_architecture_exterior_interior.jpg",
+      "caption": "A diptych view of a Swiss brutalist church featuring an exterior with raw concrete geometric stacking and a spacious interior with intricate concrete ceiling structures and wooden pews.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural image of Swiss architecture in Zurich featuring raw concrete brutalist design",
+    "image_info": {
+      "url": "https://gestalten.com/cdn/shop/articles/Eglise_st_Nicolas_01_2048x.progressive.jpg?v=1615980701",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 445818,
+      "width": 1400,
+      "height": 1756,
+      "total_pixels": 2458400,
+      "basic_score": 0.6148471103678458,
+      "file_name": "swiss-brutalist-concrete-church-architecture.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is a stunning and high-quality representation of Swiss Brutalist architecture, perfectly matching the 'raw concrete' and 'brutalist design' aspects of the prompt. The texture and lighting are excellent. Note: Geographically, this specific iconic building (Church of St. Nicolas) is located in Hérémence, Switzerland, rather than Zurich, but it aesthetically captures the requested style perfectly.",
+      "file_name": "swiss-brutalist-concrete-church-architecture.jpg",
+      "caption": "A striking architectural photograph of a massive Brutalist concrete building in Switzerland, featuring complex geometric forms, raw textures, and snow-dusted ledges under a bright sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural photography of a contemporary concrete museum or cultural building with clean geometric lines",
+    "image_info": {
+      "url": "https://images.adsttc.com/media/images/6706/f2a9/4003/182e/95df/f6ac/newsletter/simple-art-museum-has-design-and-research_1.jpg?1728508604",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 63624,
+      "width": 750,
+      "height": 563,
+      "total_pixels": 422250,
+      "basic_score": 0.8305051444139955,
+      "file_name": "modern-minimalist-white-concrete-museum-entrance-geometric.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly embodies the search query with its striking minimalist design, clean geometric lines, and symmetrical composition. The unique stepped roof architecture matches the 'modern' and 'museum' descriptors excellently. The photography is professional with soft, natural lighting.",
+      "file_name": "modern-minimalist-white-concrete-museum-entrance-geometric.jpg",
+      "caption": "A minimalist white concrete building featuring a distinctive stepped geometric roof overhang and glass entrance, with two visitors standing near the doorway adding scale to the modern architecture.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural photography of a contemporary concrete museum or cultural building with clean geometric lines",
+    "image_info": {
+      "url": "https://gstatic1.promeai.pro/gallery/publish/2024/09/24/4156e452c7054ca79f37a1a72d18f803.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 307885,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9446234388279567,
+      "file_name": "modern-concrete-museum-architecture-interior.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing high-end architectural photography of a modern concrete structure. The composition highlights geometric lines and minimalist aesthetics effectively. The motion blur on the walking figure is a stylistic choice that adds life and scale without compromising the sharpness of the architecture.",
+      "file_name": "modern-concrete-museum-architecture-interior.jpg",
+      "caption": "A professional architectural photograph of a modern concrete museum interior featuring towering columns, massive floor-to-ceiling glass pivoting doors, and clean geometric lines, with a blurred figure adding scale.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural photography of a contemporary concrete museum or cultural building with clean geometric lines",
+    "image_info": {
+      "url": "https://gstatic1.promeai.pro/gallery/publish/2024/10/14/298f74602bfb4372a2fe0d66054d49f7.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 351467,
+      "width": 1344,
+      "height": 768,
+      "total_pixels": 1032192,
+      "basic_score": 0.9546526569481375,
+      "file_name": "modern-concrete-cultural-building-facade.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent match for the prompt, showcasing a contemporary building with strong geometric lines and a minimalist concrete/stone aesthetic. The composition is professional and balanced, effectively capturing the architectural style requested.",
+      "file_name": "modern-concrete-cultural-building-facade.jpg",
+      "caption": "Front view of a modern minimalist museum building featuring geometric concrete cladding, recessed balconies, and a sculpture group of seated figures in the foreground.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional architectural photography of a contemporary concrete museum or cultural building with clean geometric lines",
+    "image_info": {
+      "url": "https://architizer-prod.imgix.net/media/14912344321272012119_OS_N307.jpg?fit=max&w=1140&q=60&auto=format&auto=compress&cs=strip&h=569",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 73241,
+      "width": 853,
+      "height": 569,
+      "total_pixels": 485357,
+      "basic_score": 0.8499773980155853,
+      "file_name": "modern_concrete_museum_geometric_architecture_sunset.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is a high-quality architectural shot that perfectly fits the 'modern concrete museum' and 'geometric lines' aspects of the prompt. The lighting and composition are excellent. However, it is distinctly asymmetrical (featuring zig-zag lines), which conflicts with the 'symmetrical' keyword in the search query, slightly reducing the relevance score.",
+      "file_name": "modern_concrete_museum_geometric_architecture_sunset.jpg",
+      "caption": "A contemporary concrete cultural building featuring sharp, angular geometric lines and a glass facade, photographed at sunset with a solitary figure walking in the foreground.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
